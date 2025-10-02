@@ -1,0 +1,72 @@
+ /* src/index.css */
+
+/* ===== RESET أساسي ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+  overflow-x: hidden; /* لمنع التمرير الأفقي */
+}
+
+/* ===== CONTAINER أساسي متجاوب ===== */
+.container {
+  width: 100%;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+/* ===== MEDIA QUERIES أساسية للكل ===== */
+
+/* 📱 Mobile (Default) - أقل من 768px */
+@media (max-width: 767px) {
+  html {
+    font-size: 14px;
+  }
+  
+  .container {
+    padding: 0 10px;
+  }
+}
+
+/* 📟 Tablet - 768px فما فوق */
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+    padding: 0 20px;
+  }
+}
+
+/* 💻 Laptop - 992px فما فوق */
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+    padding: 0 25px;
+  }
+}
+
+/* 🖥️ Desktop - 1200px فما فوق */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+    padding: 0 30px;
+  }
+}
+
+/* 🖥️ Large Screens - 1400px فما فوق */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
